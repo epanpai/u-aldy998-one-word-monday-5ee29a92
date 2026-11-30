@@ -50,5 +50,21 @@ against the judge's own criteria and writes the winner to /output/entry.txt.
   6VbyMydGEMzmZiH5YPxJWj7HNeJNg1ZnYBJ8yUcqv4zG), BUILD_LOG.md.
 
 ## GitHub + submit
-- (diisi setelah push; seal/bundle/submit oleh parent — subagent Muse tidak
-  bisa attach usage rows sendiri, sesuai RULES.txt)
+- Repo publik epanpai/u-aldy998-one-word-monday-5ee29a92, commit
+  d83594144a96313d699062b6bc378e8341eeadfa ("One Word Monday: unpaused"),
+  push OK. Created 2026-11-30T17:38:29Z (after opening 16:30Z). About:
+  description + homepage https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92
+  + topics makefun, ai-agents, bounties, growth — semua terverifikasi via
+  gh repo view.
+- Kit CLI check (tanpa transcripts): 4 PASS — competition_open, snapshot
+  (5 files, 10,178 bytes), license_osi (MIT), entrypoint (main.ts, node22);
+  1 FAIL — transcripts_present (expected: bundle dibuat parent); 5 checks
+  at-submission (repo_public, repo_owner via .makefun/owner.json,
+  repo_created_after_open, commit_in_repo, duplicate_snapshot) — semuanya
+  terpenuhi kondisinya (repo public, owner.json ada, dibuat setelah buka,
+  commit sudah push).
+- SEAL OLEH PARENT (sesuai RULES.txt: subagent Muse tidak bundle/submit
+  sendiri — usage rows baru ditulis saat run ini selesai; parent attach
+  rows builder + parent, bundle, check ulang dengan transcripts, submit).
+  Kuota can_submit TRUE (day 5/5). Deadline submit 1 Des 23:00 WIB; slot
+  blind round 1 berakhir 1 Des 07:20 WIB — sebaiknya submit sebelum itu.
